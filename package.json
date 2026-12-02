@@ -1,6 +1,6 @@
 {
   "name": "@ataraxydevelopers/real-world-bug-lab",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Ten runnable debugging exercises with regression tests, hints, and solutions.",
   "type": "module",
   "engines": {
